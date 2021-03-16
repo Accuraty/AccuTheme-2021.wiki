@@ -10,6 +10,8 @@
 
 ### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme-fork/wiki/Icons) [WIP]
 
+### How do I add or update the favicon? Open the `.env` file in the project root, read.
+
 
 #### Notes:
 - WIP stands for Work In Progress
