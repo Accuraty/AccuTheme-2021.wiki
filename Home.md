@@ -11,5 +11,17 @@
 ### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme-fork/wiki/Icons) [WIP]
 
 
-Notes:
-* WIP stands for Work In Progress
+#### Notes:
+- WIP stands for Work In Progress
+- You can help improve this Wiki, share what you learn and figure out!
+
+
+<hr>
+
+##### How to edit this Wiki locally?
+- Git Clone the repo to a new local project (add .wiki.git)
+- If you use a Branch, to make them visible you must merge your branch INTO main (see image below)
+- [Read the docs here](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
+
+![Merge Branch](media/git-wiki-tltQEp8Nbm.png)
+ 
