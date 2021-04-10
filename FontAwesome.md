@@ -1,3 +1,5 @@
+_[ this is a mess and needs a clean-up and re-write, thought there is a ton of useful stuff on this page ]_
+
 # FontAwesome, FontAwesome Pro, and 2sxc Icons
 
 ## Quick Overview
@@ -11,7 +13,7 @@
 > **Reminder**: [there is always a reminder, right?]
 
 
-### Adding FontAwesome
+### 1. Adding FontAwesome
 
 Similar to Fonts, use DnnCssInclude
 
@@ -41,13 +43,13 @@ And there are DOCS; https://www.dnndocs.com/content/tutorials/client-resources
 
 ```
 
-### Accuraty Owns a Full FontAwesome Pro Lisence
+### 2. Accuraty Owns a Full FontAwesome Pro Lisence
 
 This allows us to use FontAwesome Pro fully in all our projects (yearly fee)...
 
 
 
-### 2sxc uses FontAwesome by default, but using Pro is much nicer
+### 3. 2sxc uses FontAwesome by default, but using Pro is much nicer
 
 [ misc notes moved here, needs clean-up and rewrite... ]
 
@@ -77,10 +79,12 @@ Steps in 2sxc for the Icon Picker, Go to the Content-Type with your "icon" field
 Css Prefix	.fa-
 Preview Css Classes	
 
-
 Daniel's answer on StackOverflow tag 2sxc; "tricky"
 https://stackoverflow.com/questions/60662445/how-do-i-configure-the-font-icon-picker-in-2sxc-with-fontawesome-5
  
+
+### More and Miscellaneous
+
 Don't forget FontAwesome has awesome sizers (like Bootstrap) for really big, beautiful icons... Example including larger Icons?
 
 ```
@@ -109,3 +113,4 @@ https://fontawesome.com/how-to-use/on-the-web/other-topics/accessibility
 
 W3 Schools has a nice "basics" page **with a lot of usage samples!**
 https://www.w3schools.com/icons/fontawesome_icons_intro.asp
+
