@@ -10,6 +10,8 @@
 
 ### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme/wiki/Icons) [WIP]
 
+### [FontAwesome big ol' buncho notes](/Accuraty/AccuTheme/wiki/FontAwesome) [draft]
+
 ### How do I add or update the favicon? Open the `.env` file in the project root, read.
 
 
