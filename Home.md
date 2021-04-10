@@ -2,13 +2,13 @@
 
 ## How do I...
 
-### [Add brand (client) colors and get Bootstrap using some of them?](/Accuraty/AccuTheme-fork/wiki/Colors) [WIP]
+### [Add brand (client) colors and get Bootstrap using some of them?](/Accuraty/AccuTheme/wiki/Colors) [WIP]
 
-### [Add the brand font(s) and get Bootstrap using them?](/Accuraty/AccuTheme-fork/wiki/Fonts)
+### [Add the brand font(s) and get Bootstrap using them?](/Accuraty/AccuTheme/wiki/Fonts) [Updated Apr 2021]
 
-### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](/Accuraty/AccuTheme-fork/wiki/Resources) [WIP]
+### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](/Accuraty/AccuTheme/wiki/Resources) [WIP]
 
-### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme-fork/wiki/Icons) [WIP]
+### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme/wiki/Icons) [WIP]
 
 ### How do I add or update the favicon? Open the `.env` file in the project root, read.
 
