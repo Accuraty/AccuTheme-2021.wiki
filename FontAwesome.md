@@ -61,6 +61,11 @@ https://github.com/2sic/2sxc/wiki/ui-field-string-font-icon-picker
 
 To use FontAwesome Pro in 2sxc Icon pickers, see PDEG setup of Content-Types Link and Link-Addon. The field name is Icon
 
+
+
+
+### X. other misc stuffs
+
 Steps to add to a GitHub project Theme/OHS (see PDEG)
 
 To get the assets in the project (node_modules), follow the Per-Project setup
