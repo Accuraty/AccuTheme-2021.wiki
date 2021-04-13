@@ -21,18 +21,15 @@ Simple example using DnnJsInclude with a Kit:
 
 ```
 <%-- FontAwesome Pro, Kits are managed here; https://fontawesome.com/kits 
-- <script src="https://kit.fontawesome.com/c0d3fuzzee.js" crossorigin="anonymous"></script>
+- <script src="https://kit.fontawesome.com/999999999.js" crossorigin="anonymous"></script>
 --%>
 <dnn:DnnJsInclude
-  FilePath="https://kit.fontawesome.com/807925797.js"
+  FilePath="https://kit.fontawesome.com/999999999.js"
   ForceProvider="DnnFormBottomProvider"
   HtmlAttributesAsString="crossorigin:anonymous" 
   Priority="100"
   runat="server"
 />
-
-
-<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.15.3/css/all.css" integrity="sha384-iKbFRxucmOHIcpWdX9NTZ5WETOPm0Goy0WmfyNcl52qSYtc2Buk0NCe6jU1sWWNB" crossorigin="anonymous">
 
 <%-- TypeKit
 Can we use HtmlAttributeAsString yet? 
