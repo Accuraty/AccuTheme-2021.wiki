@@ -26,16 +26,19 @@ Simple example using DnnJsInclude with a Kit:
 <dnn:DnnJsInclude
   FilePath="https://kit.fontawesome.com/807925797.js"
   ForceProvider="DnnFormBottomProvider"
+  HtmlAttributesAsString="crossorigin:anonymous" 
   Priority="100"
   runat="server"
 />
 
+<%-- TypeKit
 Can we use HtmlAttributeAsString yet? 
 Worth reading; https://dnncommunity.org/forums/aft/286 
 And there are DOCS; https://www.dnndocs.com/content/tutorials/client-resources
+--%>
 <dnn:DnnJsInclude 
-  FilePath="https://use.typekit.net/xie1khe.js"  
-  HtmlAttributesAsString="crossorigin:anonymous"    <<<
+  FilePath="https://use.typekit.net/xyx7khk.js"  
+  HtmlAttributesAsString="crossorigin:anonymous" 
   Priority="100"
   runat="server" 
 />

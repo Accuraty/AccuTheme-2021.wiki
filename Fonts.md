@@ -10,6 +10,8 @@
 
 > **Reminder**: if possible, include a comment with link to the home of asset you are including like the examples below. Future you will thank yourself. It is also an excellent practice to (in the comments) include the original code (see Google example below) recommended by the source, before you convert it for use as a Dnn*Include.
 
+> **Important**: DnnJsInclude and DnnCssInclude have options to do more than is obvious. Need `crossorigin`? Need the asset near the ending `</body>` tag? [Read the docs here](https://dnndocs.com/content/tutorials/client-resources/index.html#webforms).
+
 
 ### Cloud-based Fonts
 
