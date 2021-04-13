@@ -59,7 +59,21 @@ This allows us to use FontAwesome Pro fully in all our projects (yearly fee)...
 Related: UI Field String, Font Icon Picker
 https://github.com/2sic/2sxc/wiki/ui-field-string-font-icon-picker
 
-To use FontAwesome Pro in 2sxc Icon pickers, see PDEG setup of Content-Types Link and Link-Addon. The field name is Icon
+To use FontAwesome Pro in 2sxc Icon pickers, see PDEG setup of Content-Types Link and Link-Addon. 
+ 
+The field name is Icon
+
+#### TEMP NOTES
+
+Steps are something like
+- get our FontAwesome Pro "kit" (js) correctly on the page
+- stop 2sxc from loading the free version
+- check now to see that both of the above are true
+- at this point, all usage (2sxc or other) of FA icons `<i class="fas fa-check"></i>` should be working
+- now (optional but recommended) you need to configure the 2sxc Icon Picker UI so it allows you and the users to pick from the full Pro icon set 
+- - in most cases this means (see screenclip below) that you just need to tell 2sxc to use a CDN sourced CSS file instead, e.g. `https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css`
+
+#### END OF TEMP NOTES
 
 ![](media/2sxc-Link-Icons-cn3Wqp2qqb.png)
 
