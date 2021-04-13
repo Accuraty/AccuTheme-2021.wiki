@@ -63,7 +63,7 @@ To use FontAwesome Pro in 2sxc Icon pickers, see PDEG setup of Content-Types Lin
  
 The field name is Icon
 
-#### TEMP NOTES
+#### DRAFT NOTES
 
 Steps are something like
 - get our FontAwesome Pro "kit" (js) correctly on the page (see the Wiki; Fonts, FontAwesome or use the DnnJsInclude sample above)
@@ -72,10 +72,12 @@ Steps are something like
 - at this point, all usage (2sxc or other) of FA icons `<i class="fas fa-check"></i>` should be working
 - now (optional but recommended) you need to configure the 2sxc Icon Picker UI so it allows you and the users to pick from the full Pro icon set 
 - first step is to make sure you have /Accu in place; [Accu-Content-app](https://github.com/Accuraty/Accu-Content-app), more specifically that you have uploaded to the server the `/Accu/dist` folder which contains `/css/all.min.css` and the minimum needed `/webfonts` files.
--- in most cases this means (see screenclip below) that you just need to tell 2sxc to use a CDN sourced CSS file instead, e.g. `[App:Path]/Accu/dist/fontawesome-pro/css/all.min.css`
+- - `[App:Path]/Accu/dist/fontawesome-pro/css/all.min.css`
 - to test that you are getting Pro icons, try "hospital-user" or "starship"
 
 #### END OF TEMP NOTES
+
+Important: when you re-download FontAwesome as a Zip, make sure you are logged in to Accuraty's account (licensed) and download the **Pro for Web version**.
 
 Note: this is what the Content App's default settings are for Link's Icon field:
 
