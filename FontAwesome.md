@@ -31,6 +31,9 @@ Simple example using DnnJsInclude with a Kit:
   runat="server"
 />
 
+
+<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.15.3/css/all.css" integrity="sha384-iKbFRxucmOHIcpWdX9NTZ5WETOPm0Goy0WmfyNcl52qSYtc2Buk0NCe6jU1sWWNB" crossorigin="anonymous">
+
 <%-- TypeKit
 Can we use HtmlAttributeAsString yet? 
 Worth reading; https://dnncommunity.org/forums/aft/286 
@@ -71,9 +74,12 @@ Steps are something like
 - check now to see that both of the above are true
 - at this point, all usage (2sxc or other) of FA icons `<i class="fas fa-check"></i>` should be working
 - now (optional but recommended) you need to configure the 2sxc Icon Picker UI so it allows you and the users to pick from the full Pro icon set 
-- - in most cases this means (see screenclip below) that you just need to tell 2sxc to use a CDN sourced CSS file instead, e.g. `https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css`
+- first step is to make sure you have /Accu in place; [Accu-Content-app](https://github.com/Accuraty/Accu-Content-app), more specifically that you have uploaded to the server the `/Accu/dist` folder which contains `/css/all.min.css` and the minimum needed `/webfonts` files.
+- - in most cases this means (see screenclip below) that you just need to tell 2sxc to use a CDN sourced CSS file instead, e.g. `[App:Path]/Accu/dist/fontawesome-pro/css/all.min.css`
 
 #### END OF TEMP NOTES
+
+Note: this is what the Content App's default settings are for Link's Icon field:
 
 ![](media/2sxc-Link-Icons-cn3Wqp2qqb.png)
 
