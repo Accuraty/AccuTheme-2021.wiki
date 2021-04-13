@@ -26,7 +26,7 @@ Simple example using DnnJsInclude with a Kit:
 <dnn:DnnJsInclude
   FilePath="https://kit.fontawesome.com/999999999.js"
   ForceProvider="DnnFormBottomProvider"
-  HtmlAttributesAsString="crossorigin:anonymous" 
+  HtmlAttributesAsString="async:async,defer:defer,crossorigin:anonymous" 
   Priority="100"
   runat="server"
 />
