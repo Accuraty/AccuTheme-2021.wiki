@@ -66,7 +66,7 @@ The field name is Icon
 #### TEMP NOTES
 
 Steps are something like
-- get our FontAwesome Pro "kit" (js) correctly on the page (see the Wiki; Fonts, FontAwesome)
+- get our FontAwesome Pro "kit" (js) correctly on the page (see the Wiki; Fonts, FontAwesome or use the DnnJsInclude sample above)
 - stop 2sxc from loading the free version; in most versions (v3 to v11+) of the Content-App, this just means making a change to one of the (usually untouched) files... simply comment out the section that is including the icons in shared assets (in v11+ this is `[App:Path]/Shared/_Assets.cshtml`)
 - check now to see that both of the above are true
 - at this point, all usage (2sxc or other) of FA icons `<i class="fas fa-check"></i>` should be working
