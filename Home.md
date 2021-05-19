@@ -12,7 +12,10 @@
 
 ### [FontAwesome big ol' buncho notes](/Accuraty/AccuTheme/wiki/FontAwesome) [draft]
 
-### How do I add or update the favicon? Open the `.env` file in the project root, read.
+### [2sxc Collaboration Notes](/Accuraty/AccuTheme/wiki/2sxc) [draft]
+
+### How do I add or update the favicon? 
+> Open the `.env` file in the project root, read.
 
 
 #### Notes:
