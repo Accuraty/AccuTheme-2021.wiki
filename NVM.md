@@ -91,4 +91,4 @@ We usually pick something from the LTS column and also the highest version of th
 
 ### To Switch Versions manually, as needed
 
-`> nvm use 14.17.1
+`> nvm use 14.17.1`
