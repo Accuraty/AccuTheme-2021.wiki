@@ -70,3 +70,25 @@ If your new terminal does NOT display like this, check in with JRF.
 Now using node v12.22.1 (64-bit)
 PS C:\GitHubLocal\{ABBV202x}>
 ```
+
+## NodeJS Verson Management
+### How do I see what version(s) of NodeJS I have installed?
+
+At the command prompt just type
+
+`> nvm ls`
+
+### How do I see what versions of NodeJS are available to install?
+ 
+`> nvm list available`
+
+
+### How do I install a specific version of NodeJS?
+
+We usually pick something from the LTS column and also the highest version of the major. So if we need v12, we'd install the highest 12.xx.xx in the LTS column like this:
+
+`> nvm install 12.22.1`
+
+### To Switch Versions manually, as needed
+
+`> nvm use 14.17.1
