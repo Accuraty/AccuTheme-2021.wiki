@@ -39,29 +39,28 @@ MS reference info if you want to read more: [Install NodeJS on Windows](https://
 Confirm you are in your AccuTheme project? Now edit the `ABBV202x.code-workspace` file in the root of the project. At the bottom, after the "settings" section, add...
 
 ```
-		"terminal.integrated.profiles.windows": {
-			
-			"PowerShell": {
-				"source": "PowerShell",
-				"icon": "terminal-powershell",
-				"args": [
-					"-NoExit",
-					"-Command", "nvm use 12.22.1",
-				],
-			},
-			"Command Prompt": {
-				"path": [
-					"${env:windir}\\Sysnative\\cmd.exe",
-					"${env:windir}\\System32\\cmd.exe"
-				],
-				"args": [],
-				"icon": "terminal-powershell",
-				"color": "terminal.ansiCyan",
-			},
-			"Git Bash": {
-				"source": "Git Bash"
-			}
+	"terminal.integrated.profiles.windows": {
+		
+		"PowerShell": {
+			"source": "PowerShell",
+			"icon": "terminal-powershell",
+			"args": [
+				"-NoExit",
+				"-Command", "nvm use 12.22.1",
+			],
 		},
+		"Command Prompt": {
+			"path": [
+				"${env:windir}\\Sysnative\\cmd.exe",
+				"${env:windir}\\System32\\cmd.exe"
+			],
+			"args": [],
+			"icon": "terminal-powershell",
+		},
+		"Git Bash": {
+			"source": "Git Bash"
+		}
+	},
 ```
 
 Save, exit all terminals and start a new one. If Windows ask you to confirm/allow things, answer yes (twice?).
