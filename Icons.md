@@ -8,12 +8,12 @@ _Bootstrap icons are built in to AccuTheme, FontAwesome Pro requires quick setup
 
 - Bootstrap's SVG sprite file is included in the Skin's asset folder (see Gulp).
 - Use the `<use>` tag to reference icons in that file by ID (no IE support). 
-- AccuKit (or AccuTheme?) has a utility function, example below
+- AccuTheme has a utility function (see /App_Code folder), example below
 
 So if you use this:
 
 ```c#
-@AccuKit.BootstrapIcon("Star fill")
+@AccuTheme.BootstrapIcon("Star fill")
 ```
 
 You'll generate this:
@@ -48,14 +48,14 @@ Bootstrap Icons have almost everything we need, but they are crucially missing s
 This would be the same code snippets as above, except the function you use would be:
 
 ```c#
-@AccuKit.AccuIcon("Facebook")
+@AccuTheme.AccuIcon("Facebook")
 ```
 
 See the code:
-- [Gulp task to get Bootstrap's SVGs](/chrismlusk/accuraty-templates/blob/AccuTheme/gulpfile.js/tasks/copy.js)
-- [AccuKit functions](/chrismlusk/accuraty-templates/blob/AccuTheme/app/App_Code/AccuKit.cshtml#L46-L60)
-- [Example use in a Skin template](/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/includes/_header.ascx#L1-L2)
-- [Example use in a Razor file](/chrismlusk/accuraty-templates/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/menus/NavPrimary/NavPrimary.cshtml#L113)
+- [Gulp task to get Bootstrap's SVGs](/Accuraty/AccuTheme/blob/AccuTheme/gulpfile.js/tasks/copy.js)
+- [AccuTheme functions](/Accuraty/AccuTheme/blob/AccuTheme/app/App_Code/AccuTheme.cshtml#L46-L60)
+- [Example use in a Skin template](/Accuraty/AccuTheme/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/includes/_header.ascx#L1-L2)
+- [Example use in a Razor file](/Accuraty/AccuTheme/blob/AccuTheme/app/Portals/_default/Skins/AccuTheme/menus/NavPrimary/NavPrimary.cshtml#L113)
 
 
 In brief we use DNN skin objects (usually in _preheader.ascx) to tell DNN's page build to get the CSS item on the page and then just wire things up in to Bootstrap in src/styles/theme/_variables.scss in the Typography section.

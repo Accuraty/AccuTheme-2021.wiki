@@ -1,5 +1,10 @@
 # Welcome to the AccuTheme wiki!
 
+## Important Update June 2021
+
+### AccuTheme needs a complex dependency upgrade
+
+This may take a few months, until then, we need to use a **Node Version Manager (NVM)** on this project. [One-time NVM setup instructions](/Accuraty/AccuTheme/wiki/NVM) [WIP]
 ## How do I...
 
 ### [Add brand (client) colors and get Bootstrap using some of them?](/Accuraty/AccuTheme/wiki/Colors) [WIP]
