@@ -11,6 +11,8 @@ Note: this is fairly common. We recently started working on CHRC's theme in Anti
 **Install** the recommended Windows NVM: GitHub [coreybutler/nvm-windows](https://github.com/coreybutler/nvm-windows#node-version-manager-nvm-for-windows)
 
 MS reference info if you want to read more: [Install NodeJS on Windows](https://docs.microsoft.com/en-us/windows/dev-environment/javascript/nodejs-on-windows)
+
+VS Code April 2021 (version 1.56) - [Terminal Profile Improvements](https://code.visualstudio.com/updates/v1_56#_terminal)
  
 **Update VSCode Settings** for Integrated Terminals - in VS Code, go to Settings (Ctrl - ,), make sure you are in User Settings, search for `@feature:terminal profiles`, under the Windows section click the <ins>Edit in settingsjson</ins>. This will add the new default (these are new features in 2021 and replace older features like `cwd`, `shellArgs`, and `shell`) section which you should modify to look like this:
 
@@ -45,7 +47,7 @@ Confirm you are in your AccuTheme project? Now edit the `ABBV202x.code-workspace
       "icon": "terminal-powershell",
       "args": [
         "-NoExit",
-        "-Command", "nvm use 12.22.1",
+        "-Command", "nvm ls",
       ],
     },
     "Command Prompt": {
