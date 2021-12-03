@@ -132,7 +132,7 @@ $accu--h1-font-size:        $accu--font-size-base * 4.5714;   // 72px
 
 6. Once that is in place you will need to add "dist/" in front of the URLs in the src line. (Ex: url('dist/webFonts/Manus/font.woff2'))
 
-7. Run the Terminal and see visit the site in an incognito window to see if your changes got applied. 
+7. Run the Terminal and visit the site in an incognito window to see if your changes got applied. 
 
   [1]: https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio
 
