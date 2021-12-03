@@ -13,6 +13,10 @@
 > **Important**: DnnJsInclude and DnnCssInclude have options to do more than is obvious. Need `crossorigin`? Need the asset near the ending `</body>` tag? [Read the docs here](https://dnndocs.com/content/tutorials/client-resources/index.html#webforms).
 
 
+### MyFonts, @import()
+
+Instructions at the bottom. See Museum of the Grand Prairie theme for reference on using MyFonts' Manus.
+
 ### Cloud-based Fonts
 
 In brief we use DNN skin objects (usually in _preheader.ascx) to tell DNN's page build to get the CSS item on the page and then just wire things up in to Bootstrap in src/styles/theme/_variables.scss in the Typography section.
@@ -114,6 +118,21 @@ $accu--h1-font-size:        $accu--font-size-base * 4.5714;   // 72px
 
 ```
 
+## Adding a MyFonts font to AccuTheme 
+
+1. Download MyFonts Kit from source and place it in Client folder on the A: Drive
+
+2. Right-click folder to extract folder - 7-Zip > Extract to "Folder Name" (Ex:"MyFonts-Kit-Manus--CCFP-MGP\")
+
+3. Open VS Code client project, and start a new branch with an appropriate name.
+
+4. Drag and drop the webFonts folder from that download under AccuTheme (files) > dist folder and you will need to right-click and Upload Folder to the server
+
+5. Under AccuTheme (source) locate the _type.scss file and add the code from the file ClientABBV.css (Ex: CCFP-MGP.css) which is located in that folder you extracted. Copy lines 21 to 29 and paste it at the top of _type.scss under the first line comment.
+
+6. Once that is in place you will need to add "dist/" in front of the URLs in the src line. (Ex: url('dist/webFonts/Manus/font.woff2'))
+
+7. Run the Terminal and see visit the site in an incognito window to see if your changes got applied. 
 
   [1]: https://developer.mozilla.org/en-US/docs/Web/API/Window/devicePixelRatio
 
