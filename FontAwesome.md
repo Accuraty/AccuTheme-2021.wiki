@@ -4,16 +4,24 @@ _[ this is a mess and needs a clean-up and re-write, thought there is a ton of u
 
 ## Quick Overview
 
-1. Adding FontAwesome (free)
+1. Built in Icon Sets and Utilities
 
-2. Or FontAwesome Pro - _This covers ..._
+2. Adding FontAwesome - Free or FontAwesome Pro
 
 3. Getting 2sxc to use FontAwesome Pro - _Like we did in PDEG_
 
 > **Reminder**: [there is always a reminder, right?]
 
 
-### 1. Adding FontAwesome
+### 1. AccuTheme has built-in Icon Sets
+ 
+Both Bootstrap Icons and AccuTheme Icons are available.
+ 
+To use Bootstrap Icons there is an AccuTheme helper, you can see examples in _footer.ascx, e.g `AccuTheme.BootstrapIcons
+ 
+By default there are no AccuTheme Icons, however, if they are added properly to the project 
+
+### 2. Adding FontAwesome (WIP)
 
 Similar to Fonts, use DnnCssInclude
 
@@ -46,13 +54,16 @@ And there are DOCS; https://www.dnndocs.com/content/tutorials/client-resources
 
 ```
 
-### 2. Accuraty Owns a Full FontAwesome Pro Lisence
+#### Accuraty Owns a Full FontAwesome Pro Lisence
 
 This allows us to use FontAwesome Pro fully in all our projects (yearly fee)...
-
+ 
+##### See DRAFT NOTES below
 
 
 ### 3. 2sxc uses FontAwesome by default, but using Pro is much nicer
+
+[ 2sxc changed a lot of this in v12+, needs research and rewrite... ] 
 
 [ misc notes moved here, needs clean-up and rewrite... ]
 
@@ -62,6 +73,8 @@ https://github.com/2sic/2sxc/wiki/ui-field-string-font-icon-picker
 To use FontAwesome Pro in 2sxc Icon pickers, see PDEG setup of Content-Types Link and Link-Addon. 
  
 The field name is Icon
+
+<hr>
 
 #### DRAFT NOTES
 
@@ -76,6 +89,7 @@ Steps are something like
 - to test that you are getting Pro icons, try "hospital-user" or "starship"
 
 #### END OF TEMP NOTES
+
 
 Important: when you re-download FontAwesome as a Zip, make sure you are logged in to Accuraty's account (licensed) and download the **Pro for Web version**.
 
@@ -136,7 +150,6 @@ Then redo the "Copy the following"
 #### What about Accessibility?
 
 https://fontawesome.com/how-to-use/on-the-web/other-topics/accessibility
-
 
 
 W3 Schools has a nice "basics" page **with a lot of usage samples!**
