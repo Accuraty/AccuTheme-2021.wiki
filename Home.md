@@ -23,7 +23,7 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 > Open the `.env` file in the project root, read.
 
 ### How do I change or update the Start, Build, Package, and other Gulp Tasks?
-> These are [Gulp Tasks and documented here](./GulpTasks.md).
+> These are [Gulp Tasks and documented here](./GulpTasks).
 
 
 #### Notes:
