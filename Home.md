@@ -7,23 +7,23 @@
 This may take a few months, until then, we need to use a **Node Version Manager (NVM)** on this project. [One-time NVM setup instructions](/Accuraty/AccuTheme/wiki/NVM) [WIP]
 ## How do I...
 
-### [Add brand (client) colors and get Bootstrap using some of them?](/Accuraty/AccuTheme/wiki/Colors) [WIP]
+### [Add brand (client) colors and get Bootstrap using some of them?](../Colors) [WIP]
 
-### [Add the brand font(s) and get Bootstrap using them?](/Accuraty/AccuTheme/wiki/Fonts) [Updated Apr 2021]
+### [Add the brand font(s) and get Bootstrap using them?](../Fonts) [Updated Apr 2021]
 
-### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](/Accuraty/AccuTheme/wiki/Resources) [WIP]
+### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](../Resources) [WIP]
 
-### [Using Icons/Sprites - Bootstrap and FontAwesome supported](/Accuraty/AccuTheme/wiki/Icons) [WIP]
+### [Using Icons/Sprites - Bootstrap and FontAwesome supported](../Icons) [WIP]
 
-### [FontAwesome big ol' buncho notes](/Accuraty/AccuTheme/wiki/FontAwesome) [draft]
+### [FontAwesome big ol' buncho notes](../FontAwesome) [draft]
 
-### [2sxc Collaboration Notes](/Accuraty/AccuTheme/wiki/2sxc) [draft]
+### [2sxc Collaboration Notes](../2sxc) [draft]
 
 ### How do I add or update the favicon? 
-> Open the `.env` file in the project root, read.
+> Open the [`.env`](/.env) file in the project root, read.
 
 ### How do I change or update the Start, Build, Package, and other Gulp Tasks?
-> These are [Gulp Tasks and documented here](./GulpTasks).
+> These are [Gulp Tasks and documented here](../GulpTasks).
 
 
 #### Notes:
