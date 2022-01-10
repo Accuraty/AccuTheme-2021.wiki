@@ -7,7 +7,7 @@
 This may take a few months, until then, we need to use a **Node Version Manager (NVM)** on this project. [One-time NVM setup instructions](/Accuraty/AccuTheme/wiki/NVM) [WIP]
 ## How do I...
 
-### [Add brand (client) colors and get Bootstrap using some of them?](../Colors) [WIP]
+### [Add brand (client) colors and get Bootstrap using some of them?](./Colors) [WIP]
 
 ### [Add the brand font(s) and get Bootstrap using them?](../Fonts) [Updated Apr 2021]
 
