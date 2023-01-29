@@ -17,7 +17,7 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 
 ### [FontAwesome big ol' buncho notes](./FontAwesome) [draft]
 
-### [2sxc Collaboration Notes](./2sxc) [draft]
+### [2sxc Collaboration Notes and Module-level SASS/SCSS Handling](./2sxc) [draft]
 
 ### How do I add or update the favicon? 
 > Open the [`.env`](./../blob/main/.env) file in the project root, read.
