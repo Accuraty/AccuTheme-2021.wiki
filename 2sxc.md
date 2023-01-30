@@ -15,4 +15,5 @@ For module (or page) specific CSS that does not belong in the Theme, AccuTheme s
 - AccuTheme.ThemeCssPath() will provide the path to the /dist folder:
 
   2023: `<link rel="stylesheet" href="@(AccuTheme.ThemeCssPath)/2sxc-Content-Links.css" data-enableoptimizations="true" />`
+  
   2022: `<link rel="stylesheet" href="@(AccuTheme.SkinCssPath)/2sxc-Content-Links.css" data-enableoptimizations="true" />`
