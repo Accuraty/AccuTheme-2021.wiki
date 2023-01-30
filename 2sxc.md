@@ -10,8 +10,9 @@
 
 For module (or page) specific CSS that does not belong in the Theme, AccuTheme supports compiling *.scss files in the `src/styles/Modules` folder to the theme's /dist folder. There are multiple [examples of this in the CUAM2020 project](https://github.com/Accuraty/CUAM2020/tree/master/src/styles/Modules).
 
-- name your source file well and include a comment so its obvious where its used (e.g. `2sxc-links.scss`)
+- name your source file well and include a comment so its obvious where its used (e.g. `2sxc-Content-Links.scss`)
 - there are samples in src/styles/Modules (Carousel.scss and LazyYouTube.scss) that demonstrate the mandatory and optional imports (functions, variables, etc)
 - AccuTheme.ThemeCssPath() will provide the path to the /dist folder:
 
-  `<link rel="stylesheet" href="@AccuTheme.ThemeCssPath()2sxc-links.css" data-enableoptimizations="true" />`
+  2023: `<link rel="stylesheet" href="@(AccuTheme.ThemeCssPath)/2sxc-Content-Links.css" data-enableoptimizations="true" />`
+  2022: `<link rel="stylesheet" href="@(AccuTheme.SkinCssPath)/2sxc-Content-Links.css" data-enableoptimizations="true" />`
