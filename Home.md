@@ -19,6 +19,9 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 
 ### [2sxc Collaboration Notes and Module-level SASS/SCSS Handling](./2sxc) [draft]
 
+### Add back the EasyDNNnews (EDN) templates that were removed in early 2021?
+> We made a [Release with the tag: EDN](https://github.com/Accuraty/AccuTheme-2021/releases/tag/EDN)
+
 ### How do I add or update the favicon? 
 > Open the [`.env`](./../blob/main/.env) file in the project root, read.
 
@@ -34,7 +37,7 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 <hr>
 
 ##### How to edit this Wiki locally?
-- Git Clone the repo to a new local project (add .wiki.git)
+- Git Clone the repo to a new local project **ADDING .wiki.git**
 - If you use a Branch, to make them visible you must merge your branch INTO main (see image below)
 - [Read the docs here](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
 
