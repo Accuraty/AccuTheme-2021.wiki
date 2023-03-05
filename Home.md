@@ -1,10 +1,9 @@
 # Welcome to the AccuTheme wiki!
 
-## Important Update June 2021
+## NVM is your friend
 
-### AccuTheme needs a complex dependency upgrade
+Most projects (including this one) need **Node Version Manager (NVM)** nowadays. Please see the [One-time NVM setup instructions](./NVM) [WIP]. As of Mar 2023, **Node v16.19.1 LTS** is the recommended choice.
 
-This may take a few months, until then, we need to use a **Node Version Manager (NVM)** on this project. [One-time NVM setup instructions](./NVM) [WIP]
 ## How do I...
 
 ### [Add brand (client) colors and get Bootstrap using some of them?](./Colors) [WIP]
@@ -31,6 +30,7 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 
 #### Notes:
 - WIP stands for Work In Progress
+- In late 2021 JDT worked thru a deep dependencies update
 - You can help improve this Wiki, share what you learn and figure out!
 
 
