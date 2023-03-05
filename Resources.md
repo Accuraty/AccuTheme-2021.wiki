@@ -42,6 +42,23 @@ _Last reviewed 20201017 JRF_
 />
 ```
 
+## Do the same thing in code? 
+
+_This is a good example because it lets us conditionally add something IF the file exists:_
+
+```
+<% 
+if ( AccuTheme.skinFileExists(AccuTheme.SkinJsPath, "common.bundle.js") ) 
+{ 
+  ClientResourceManager.RegisterScript(
+    this.Page, 
+    AccuTheme.SkinJsPath + "/" + "common.bundle.js", 
+    103,
+    "DnnFormBottomProvider"
+  );
+}
+%>
+```
 
 Notes:
 * we like to pronouce "resources," "race horses."
