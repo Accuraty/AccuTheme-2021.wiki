@@ -22,10 +22,10 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 ### Add back the EasyDNNnews (EDN) templates that were removed in early 2021?
 > We made a [Release with the tag: EDN](https://github.com/Accuraty/AccuTheme-2021/releases/tag/EDN)
 
-### How do I add or update the favicon? 
+### Add or update the favicon? 
 > Open the [`.env`](./../blob/main/.env) file in the project root, read.
 
-### How do I change or update the Start, Build, Package, and other Gulp Tasks?
+### Change or update the Start, Build, Package, and other Gulp Tasks?
 > These are [Gulp Tasks and documented here](./GulpTasks).
 
 
@@ -42,4 +42,3 @@ This may take a few months, until then, we need to use a **Node Version Manager 
 - [Read the docs here](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
 
 ![Merge Branch](media/git-wiki-tltQEp8Nbm.png)
- 
