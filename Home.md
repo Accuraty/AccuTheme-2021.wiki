@@ -41,4 +41,4 @@ Most projects (including this one) need **Node Version Manager (NVM)** nowadays.
 - If you use a Branch, to make them visible you must merge your branch INTO main (see image below)
 - [Read the docs here](https://docs.github.com/en/github/building-a-strong-community/adding-or-editing-wiki-pages)
 
-![Merge Branch](media/git-wiki-tltQEp8Nbm.png)
+![image](https://user-images.githubusercontent.com/653301/222974799-e470b4f6-e166-43c4-a19c-96d2e2959f9f.png)
