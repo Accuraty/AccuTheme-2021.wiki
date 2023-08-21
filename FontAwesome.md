@@ -73,8 +73,11 @@ The field name is Icon
 
 <hr>
 
-#### DRAFT NOTES
-It is important to understand there are two sides to this. 1) when your page (2sxc View) is loading the final content for the user on the DNN page output, this should be coming from the CDN. 2) in the 2sxc Edit UI (Angular), the Font-Icon Picker has its own settings in the Edit Fields UI; for cross-origin (security) reasons these need to load locally, not from CDN.
+#### UDPATED NOTES
+These are the main things to know:
+1. when your page (2sxc View) is loading the final content for the user on the DNN page output, this should be coming from the CDN. 
+2. in the 2sxc Edit UI (Angular), the Font-Icon Picker has its own settings in the Edit Fields UI; for cross-origin (security) reasons these need to load locally, not from CDN.
+3. Every 2sxc field using an Input of **font-icon-picker** will need to have its config update
 
 ##### Steps are something like ** UPDATED 20230821 JRF **
 
