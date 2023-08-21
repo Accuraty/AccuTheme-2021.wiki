@@ -77,21 +77,37 @@ The field name is Icon
 <hr>
 
 #### DRAFT NOTES
+It is important to understand there are two sides to this. 1) when your page (2sxc View) is loading the final content for the user on the DNN page output, this should be coming from the CDN. 2) in the 2sxc Edit UI (Angular), the Font-Icon Picker has its own settings in the Edit Fields UI; for cross-origin (security) reasons these need to load locally, not from CDN.
 
-Steps are something like
+##### Steps are something like ** UPDATED 20230821 JRF **
+
+**Page/View Output:**
 - get our FontAwesome Pro "kit" (js) correctly on the page (see the Wiki; Fonts, FontAwesome or use the DnnJsInclude sample above)
 - stop 2sxc from loading the free version; in most versions (v3 to v11+) of the Content-App, this just means making a change to one of the (usually untouched) files... simply comment out the section that is including the icons in shared assets (in v11+ this is `[App:Path]/Shared/_Assets.cshtml`)
 - check now to see that both of the above are true (just View Page Source, search for "fontawesome" and make sure only the kit is on the page)
 - at this point, all usage (2sxc or other) of FA icons `<i class="fas fa-check"></i>` should be working
+
+**Font-Icon Picker in the 2sxc Edit Fields UI (requires setup PER field)**
 - now (optional but recommended) you need to configure the 2sxc Icon Picker UI so it allows you and the users to pick from the full Pro icon set 
-- first step is to make sure you have /Accu in place; [Accu-Content-app](https://github.com/Accuraty/Accu-Content-app), more specifically that you have uploaded to the server the `/Accu/dist` folder which contains `/css/all.min.css` and the minimum needed `/webfonts` files.
-- - `[App:Path]/Accu/dist/fontawesome-pro/css/all.min.css`
-- to test that you are getting Pro icons, try "hospital-user" or "starship"
+- first step is to get the [Assets downloaded from FontAwesome](https://fontawesome.com/download); this will be a Zip file with a ton of stuff in it
+- unzip without changing the original filename, as of v6.4 it was `fontawesome-pro-6.4.2-web`
+- **copy** this entire folder to /Portals/0/2sxc/Content/Icons/ << here (see screenshot below)
+- then update the settings in the Font-Icon Picker
+  - Preview Css Classes: "fas fa-solid" (for v6+ you do not need "fas" anymore)
+  - Files: [App:Path]/Icons/fontawesome-pro-6.4.2-web/css/all.min.css
+- save, reload, test... 
+  - search for "lighthouse" it was introduced in v6.4+, so once you see it working in the Edit UI and on the Page
+  - to test that you are getting Pro icons (not just free), try "hospital-user" or "starship"
+
+![image](https://github.com/Accuraty/AccuTheme-2021/assets/653301/b451e3b5-c695-4b6c-b926-8d74ede18333)
+
+##### Outside the Content App?
+
+Rather than upload a sep. copy to each app, instead of App:Path token you could try `/Portals/0/2sxc/Content/Icons/fontawesome-pro-6.4.2-web/css/all.min.css`
 
 #### END OF TEMP NOTES
 
-
-Important: when you re-download FontAwesome as a Zip, make sure you are logged in to Accuraty's account (licensed) and download the **Pro for Web version**.
+##### Important: when you re-download FontAwesome as a Zip, make sure you are logged in to Accuraty's account (licensed) and download the **Pro for Web version**.
 
 Note: this is what the Content App's default settings are for Link's Icon field:
 
