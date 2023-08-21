@@ -10,9 +10,6 @@ _[ this is a mess and needs a clean-up and re-write, thought there is a ton of u
 
 3. Getting 2sxc to use FontAwesome Pro - _Like we did in PDEG_
 
-> **Reminder**: [there is always a reminder, right?]
-
-
 ### 1. AccuTheme has built-in Icon Sets
  
 Both Bootstrap Icons and AccuTheme Icons are available.
@@ -104,6 +101,13 @@ It is important to understand there are two sides to this. 1) when your page (2s
 ##### Outside the Content App?
 
 Rather than upload a sep. copy to each app, instead of App:Path token you could try `/Portals/0/2sxc/Content/Icons/fontawesome-pro-6.4.2-web/css/all.min.css`
+
+>>> **Reminder**: [there is always a reminder, right?] 
+>>> for v6+ you have to update your 2sxc View output 
+>>> from `class="fas"` to `class="fa-solid"` or add some code to allow the user to select solid, duotone, etc. and put together the modern set of needed classes.
+
+2sxc Docs (as of v16+) for the **Font-Icon Picker** Field Input Type
+[https://docs.2sxc.org/basics/data/fields/string-font-icon-picker.html](https://docs.2sxc.org/basics/data/fields/string-font-icon-picker.html)
 
 #### END OF TEMP NOTES
 
