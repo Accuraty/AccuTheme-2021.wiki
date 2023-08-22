@@ -110,14 +110,26 @@ Rather than upload a sep. copy to each app, instead of App:Path token you could 
 2sxc Docs (as of v16+) for the **Font-Icon Picker** Field Input Type
 [https://docs.2sxc.org/basics/data/fields/string-font-icon-picker.html](https://docs.2sxc.org/basics/data/fields/string-font-icon-picker.html)
 
-#### END OF TEMP NOTES
-
 ##### Important: when you re-download FontAwesome as a Zip, make sure you are logged in to Accuraty's account (licensed) and download the **Pro for Web version**.
 
 Note: this is what the Content App's default settings are for Link's Icon field:
 
 ![](media/2sxc-Link-Icons-cn3Wqp2qqb.png)
 
+#### To TEST What Version is on the Page >>> TESTS <<<
+
+To verify Free vs Pro or that you have the latest version (on the page and in the 2sxc Edit UI), here are some icons to try
+
+- lighthouse - added v6.4
+- dolphin - added v6.0 pro
+- virus-covid - added v6.0 free
+- spotify - brands
+- child-dress - added v6.1.1
+- water - added v5.5 free
+- user-minus - added v5.0
+- minus - an original from v1.0 and should always work
+
+Search for more FontAwesome Icons here: [https://fontawesome.com/search](https://fontawesome.com/search)
 
 ### X. other misc stuffs
 
@@ -144,21 +156,6 @@ Preview Css Classes
 
 Daniel's answer on StackOverflow tag 2sxc; "tricky"
 https://stackoverflow.com/questions/60662445/how-do-i-configure-the-font-icon-picker-in-2sxc-with-fontawesome-5
- 
-#### To TEST What Version is on the Page >>> TESTS <<<
-
-To verify Free vs Pro or that you have the latest version (on the page and in the 2sxc Edit UI), here are some icons to try
-
-- lighthouse - added v6.4
-- dolphin - added v6.0 pro
-- virus-covid - added v6.0 free
-- spotify - brands
-- child-dress - added v6.1.1
-- water - added v5.5 free
-- user-minus - added v5.0
-- minus - an original from v1.0 and should always work
-
-Search for more FontAwesome Icons here: [https://fontawesome.com/search](https://fontawesome.com/search)
 
 #### More and Miscellaneous
 
@@ -180,7 +177,6 @@ CD to the project (theme) folder
 > npm update @fortawesome/fontawesome-pro
 
 Then redo the "Copy the following"
-
 
 #### What about Accessibility?
 
