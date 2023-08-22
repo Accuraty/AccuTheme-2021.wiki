@@ -84,6 +84,7 @@ Related: UI Field String, Font Icon Picker
 - now (optional but recommended) you need to configure the 2sxc Icon Picker UI so it allows you and the users to pick from the full Pro icon set 
 - these _next steps should be done on the server_, if that is not possible, then via FTP is an okay second choice
   - first step is to get the [Assets downloaded from FontAwesome](https://fontawesome.com/download); as of v6 this was a large blue button that says, "Pro for Web", the download will be a Zip file with a ton of stuff in it (over 150 MBs)
+  - _time-saver: leave the unzipped folder on the server for re-use,_ `C:\T\fontawesome-pro-6.4.2-web`
   - unzip without changing the original filename, as of v6.4 it was `fontawesome-pro-6.4.2-web.zip`
   - **copy** the contents of this entire folder to /Portals/0/2sxc/Content/Icons/fontawesome-pro << here (see screenshot below)
   - **important:** make sure you "copy" (not "move") so that the files inherit the website folders permissions
