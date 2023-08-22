@@ -51,7 +51,7 @@ Accuraty Owns a Full FontAwesome Pro Lisence, this allows us to use FontAwesome 
 
 If your theme is putting FontAwesome on the page then you do not want 2sxc adding it again, especially a different version. In DNN, make sure you are logged in as a Host (Super). In any 2sxc App, go to the App Admin interface (configure app). On the App tab you will see Settings. If you want to do this Globally (for the entire DNN+2sxc instance, all sites/portals), open the Global / System Settings (see screenclip below).
 
-Then Edit System Settings. Expand Web Resources, add a new item, in the bottom field `Resource Items` click to add, add (+). Now you should be adding a new Web Resource Settings Identifier (it will show starting with, "WebResources." 
+Then Edit System Settings. Expand Web Resources, add a new item, in the bottom field `Resource Items` click to add, add (+). Now you should be adding a new Web Resource Settings Identifier (it will show starting with, "WebResources.") 
 
 - Use the dropdown to select "FontAwesome5"
 - Toggle the switch until it says, "Disbale this resource" 
