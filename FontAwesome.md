@@ -43,8 +43,6 @@ Simple example using DnnJsInclude with a Kit:
 
 Accuraty Owns a Full FontAwesome Pro Lisence, this allows us to use FontAwesome Pro fully in all our projects (yearly fee). So on most medium to large projects we upgrade the Theme to use Pro and the latest version.
  
-##### See DRAFT NOTES below
-
 ### 2sxc uses FontAwesome v5 Free by default (as of v16+)
  
 #### To turn this off globally (or Site or App wide) in the 2sxc Settings Stack
