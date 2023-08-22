@@ -6,7 +6,7 @@ _[ Cleaned up (mostly) and rewritten for 2sxc v16+ and FontAwesome v6+ 20230822 
 
 1. For our custom theme built with AccuTheme we (almost) always get the FontAwesome Kit on the page in code/control in includes/_preheader.ascx. Then, other than 2sxc, it just works and there is nothing to worry about. Upgrading versions (free to Pro or v5 to v6) can then be done on the FontAwseome site in the Kit's settings.
 
-2. By default, 2sxc uses free FontAwesome and usually a) adds FontAwesome 5 (no-brands) to DNN's page output via CDN and b) uses a local copy of FontAwesome 5 (no-brands) in the Edit UI (Angular) specifically in the Field Input icon-edit-picker. 
+2. By default, 2sxc uses free FontAwesome and usually a) adds FontAwesome 5 Free (no-brands) to DNN's page output via CDN and b) uses a local copy of FontAwesome in the Edit UI (Angular) specifically in the Field Input icon-edit-picker. 
 
 > Note that if we have FontAwesome on the page via AccuTheme, you do not want 2sxc adding a second version and we turn this off globally in the 2sxc Settings Stack (see below).
 
