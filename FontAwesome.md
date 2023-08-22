@@ -95,7 +95,7 @@ Related: UI Field String, Font Icon Picker
 
 In the future, to update to a newer version of FontAwesome, we should be able to just download, extract, and copy the new version in to that folder. 
 
-![image](https://github.com/Accuraty/AccuTheme-2021/assets/653301/b451e3b5-c695-4b6c-b926-8d74ede18333)
+![image](https://github.com/Accuraty/AccuTheme-2021/assets/653301/edd6e99d-3f2d-4e5c-a425-ac9e95a9eac7)
 
 ##### Outside the Content App?
 
