@@ -129,6 +129,10 @@ To verify Free vs Pro or that you have the latest version (on the page and in th
 
 Search for more FontAwesome Icons here: [https://fontawesome.com/search](https://fontawesome.com/search)
 
+#### FontAwesome has lots of great built in modifiers, [here is a Cheat Sheet](https://fontawesome.com/docs/web/style/style-cheatsheet) 
+
+Did you know that they have [easy to use Animations](https://fontawesome.com/docs/web/style/animate)?
+
 ### X. other misc stuffs
 
 Steps to add to a GitHub project Theme/OHS (see PDEG)
