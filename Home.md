@@ -6,9 +6,9 @@ Most projects (including this one) need **Node Version Manager (NVM)** nowadays.
 
 ## How do I...
 
-### [Add brand (client) colors and get Bootstrap using some of them?](./Colors) [WIP]
+### [Add brand/client colors and get Bootstrap using some of them?](./Colors) [WIP]
 
-### [Add the brand font(s) and get Bootstrap using them?](./Fonts) [Updated Apr 2021]
+### [Add the brand fonts and get Bootstrap using them?](./Fonts) [Updated Apr 2021]
 
 ### [Common Examples of Adding JS and CSS stuff in _preheader.ascx](./Resources) [WIP]
 
