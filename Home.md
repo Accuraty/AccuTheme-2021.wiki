@@ -27,12 +27,25 @@ Most projects (including this one) need **Node Version Manager (NVM)** nowadays.
 ### Change or update the Start, Build, Package, and other Gulp Tasks?
 > These are [Gulp Tasks and documented here](./GulpTasks).
 
+### Mime Types should NOT exist in the web.config file
+
+#### Verified Modern Mime Types to add in IIS (or Apache) 
+
+Note: 
+- below are correct as of 20231015 JRF
+- below are the common ones missing in IIS 8/9/10+ that we run in to in our (DNN) projects
+- its always okay to add or update to match this list (and you should)
+
+- .svg   = image/svg+xml
+- .woff  = font/woff
+- .woff2 = font/woff2
+- .webmanifest = application/json
+- .webp  = image/webp
 
 #### Notes:
 - WIP stands for Work In Progress
 - In late 2021 JDT worked thru a deep dependencies update
 - You can help improve this Wiki, share what you learn and figure out!
-
 
 <hr>
 
