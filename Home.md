@@ -38,6 +38,7 @@ Note:
 - below are the common ones missing in IIS 8/9/10+ that we run in to in our (DNN) projects
 - its always okay to add or update to match this list (and you should)
 
+- .js    = text/javascript
 - .svg   = image/svg+xml
 - .woff  = font/woff
 - .woff2 = font/woff2
