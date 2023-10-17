@@ -29,7 +29,9 @@ Most projects (including this one) need **Node Version Manager (NVM)** nowadays.
 
 stop
 
-### Mime Types should NOT exist in the web.config file
+### Mime Types should NOT exist in the DNN web.config file
+
+We set them correctly on the server via IIS MIME Types (via the MMC). The following servers were updated (perfect) as of 20231016 by JRF: DS3456, DS2035, DS2030, WEBSVR4
 
 #### Verified Modern Mime Types to add in IIS (or Apache) 
 
@@ -38,12 +40,15 @@ Note:
 - below are the common ones missing in IIS 8/9/10+ that we run in to in our (DNN) projects
 - its always okay to add or update to match this list (and you should)
 
+VERIFIED AND CORRECT MIME TYPES:
 - .js    = text/javascript
 - .svg   = image/svg+xml
-- .woff  = font/woff
-- .woff2 = font/woff2
 - .webmanifest = application/json
 - .webp  = image/webp
+- .woff  = font/woff
+- .woff2 = font/woff2
+
+#### END OF MIME TYPES
 
 #### Notes:
 - WIP stands for Work In Progress
