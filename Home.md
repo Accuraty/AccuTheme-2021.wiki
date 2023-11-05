@@ -1,8 +1,14 @@
-# Welcome to the AccuTheme wiki!
+# Welcome to the AccuTheme-Bs4 wiki!
+
+## NodeJS <mark>v16.20.2</mark> (64-bit) <<< 20231105 JRF
+
+As of 11/05/2023, **NodeJS 16.20.2 LTS** is the highest version that will survive `npm install` (initial setup). Tried 18.18.2 and failed on gyp related stuff (did NOT try to fix).
 
 ## NVM is your friend
 
-Most projects (including this one) need **Node Version Manager (NVM)** nowadays. Please see the [One-time NVM setup instructions](./NVM) [WIP]. As of Mar 2023, **Node v16.19.1 LTS** is the recommended choice.
+Many projects (this one definitely) need **Node Version Manager (NVM)** nowadays. Please see the [One-time NVM setup instructions](./NVM) [WIP]. 
+
+As of Mar 2023, **Node v16.19.1 LTS** is the recommended choice.
 
 ## How do I...
 
